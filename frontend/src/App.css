@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #243044; background: #f3f5f8; }
+.app { min-height: 100vh; }
+header { background: #17365d; color: white; padding: 24px max(calc((100% - 1100px) / 2), 24px); }
+header h1 { margin: 0 0 6px; font-size: 25px; }
+header p { margin: 0; opacity: .85; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px max(calc((100% - 1100px) / 2), 24px); background: white; box-shadow: 0 2px 6px #00000010; }
+button { border: 0; border-radius: 5px; padding: 11px 16px; background: #1769aa; color: white; font-weight: 600; cursor: pointer; }
+button:hover { filter: brightness(.94); }
+button:disabled { opacity: .5; cursor: not-allowed; }
+nav button { background: #e8edf3; color: #243044; }
+nav button.ativo { background: #1769aa; color: white; }
+main { max-width: 1100px; margin: 28px auto; padding: 28px; background: white; border-radius: 9px; box-shadow: 0 3px 16px #1b355510; }
+h2 { margin-top: 0; color: #17365d; }
+h3 { margin-top: 28px; color: #17365d; }
+.formulario { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+label { display: flex; flex-direction: column; gap: 7px; font-weight: 600; font-size: 14px; }
+input, textarea, select { width: 100%; border: 1px solid #cbd3dd; border-radius: 5px; padding: 11px; font: inherit; font-weight: 400; background: white; }
+textarea { min-height: 78px; resize: vertical; }
+.largura-total { grid-column: 1 / -1; }
+.feedback { padding: 12px 14px; border-radius: 5px; }
+.sucesso { background: #e7f6ed; color: #176338; }
+.erro { background: #fdecec; color: #9b2525; }
+.tabela { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e4e8ed; }
+th { background: #f3f6f9; }
+.perigo { background: #b83b3b; padding: 8px 12px; }
+.seletor { max-width: 500px; margin-bottom: 20px; }
+.detalhes { padding: 16px; background: #f6f8fa; border-radius: 6px; margin: 16px 0; }
+.detalhes h3 { margin: 0 0 12px; }
+.linha-associacao { display: flex; align-items: end; gap: 12px; flex-wrap: wrap; }
+.linha-associacao label { flex: 1; min-width: 240px; }
+.miniatura { max-width: 140px; max-height: 120px; object-fit: contain; }
+footer { text-align: center; color: #697586; padding: 20px; font-size: 13px; }
+@media (max-width: 650px) { main { margin: 12px; padding: 18px; } .formulario { grid-template-columns: 1fr; } .largura-total { grid-column: auto; } nav { padding: 12px; } }

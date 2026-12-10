@@ -1,0 +1,12 @@
+const router = require('express').Router();
+const controller = require('../controllers/produtoController');
+const associacao = require('../controllers/associacaoController');
+router.get('/', controller.listar);
+router.get('/:id', controller.buscarPorId);
+router.post('/', controller.criar);
+router.put('/:id', controller.atualizar);
+router.delete('/:id', controller.excluir);
+router.get('/:produtoId/fornecedores', associacao.listarFornecedoresDoProduto);
+router.post('/:produtoId/fornecedores', associacao.associar);
+router.delete('/:produtoId/fornecedores/:fornecedorId', associacao.desassociar);
+module.exports = router;
